@@ -1,37 +1,39 @@
-# QA Bug Reports Portfolio (Manual)
+# QA Bug Reports – Manual Testing Portfolio
 
-This repository contains **manual QA bug reports** written in a consistent, recruiter-friendly format.
-Focus areas:
-- clear reproduction steps
-- expected vs actual results
-- environment details
-- severity/priority reasoning (without exaggeration)
-- evidence (screenshots / short clips when available)
+This repository contains **manual QA bug reports** based on hands-on testing of
+real software systems, including desktop applications, web applications, and
+client–server / multiplayer environments.
 
-## What’s inside
-- `/reports/` — bug reports written as Markdown files
-- `/templates/` — reusable bug report template(s)
-- `REAL_ISSUES.md` — links to my public GitHub issues submitted to open-source projects (when available)
+All reports are written in a **Jira-style format** with clear reproduction steps,
+expected vs actual results, and justified severity and priority.
 
-## Bug report format (standard)
+## Focus Areas
+- Functional defects
+- Client–server behavior
+- Multiplayer / online session stability
+- Data validation and logical errors
+- UX consistency issues
+- Regression-related failures
+
+## What’s Included
+- `/reports/` — detailed bug reports in Markdown
+- `/templates/` — reusable bug report template
+- `REAL_ISSUES.md` — links to publicly submitted GitHub issues (when applicable)
+
+## Bug Report Standards Used
 Each report includes:
-- Title
-- Environment (device/OS/browser/build when known)
+- Environment details (platform, browser/app, build)
 - Preconditions
-- Steps to reproduce
-- Expected result
-- Actual result
-- Severity / Priority (brief reasoning)
-- Notes (suspected area, patterns, edge cases)
-- Evidence (image/video link if available)
+- Step-by-step reproduction
+- Expected vs actual results
+- Severity and priority with reasoning
+- Notes on impact, consistency, and risk
 
-## Why this repo exists
-Recruiters typically want to see **how you think** and **how you communicate**.
-These reports are designed to be readable in 60 seconds.
+## Why This Repo Exists
+The goal is to demonstrate:
+- Clear bug communication
+- Strong reproduction discipline
+- Understanding of system behavior, not just UI issues
 
----
-
-## Quick links
-- Sample reports: see `/reports/`
-- Templates: see `/templates/`
-- Real issue submissions: see `REAL_ISSUES.md`
+Supporting test cases related to these bugs are available in the
+**qa-manual-portfolio** repository.
